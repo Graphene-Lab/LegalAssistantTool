@@ -47,3 +47,6 @@ archive**, and a grounded legal opinion whose citations are all verifiable.
 
 Publishes a GitHub release zip **and** a NuGet package. AIOffice builds it into
 `Tools/LegalAssistantTool` on every dev build; AgentBridge does not fetch it.
+
+Publish the `v*` tag (GitHub Release zip) before any host release that must ship it: hosts take
+the latest published zip at build time and the updater replaces `Tools/LegalAssistantTool/` with it.
