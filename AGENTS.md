@@ -1,6 +1,7 @@
 # LegalAssistantTool — notes for coding agents
 
-> Read this file first. This repo is one tool plugin of the AIOffice solution: it is compiled on
+> Read this file first. Respect [CONTRIBUTING.md](CONTRIBUTING.md): its rules apply to every change.
+> This repo is one tool plugin of the AIOffice solution: it is compiled on
 > its own and loaded by the hosts from `Tools/LegalAssistantTool/` at runtime.
 
 ## What this is
@@ -12,6 +13,7 @@ archive**, and a grounded legal opinion whose citations are all verifiable.
 
 | If you touch… | Read first |
 |---|---|
+| any change | [CONTRIBUTING.md](CONTRIBUTING.md) — the rules developers must respect; the agent must follow them |
 | anything | [PLUGIN-GUARDRAILS](../AIOrchestrator/docs-dev/PLUGIN-GUARDRAILS.md) — the contract shared by the 12 plugins; the file lives in the sibling AIOrchestrator repo (private), reachable from the solution checkout |
 | the overall design | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [docs/DEVELOPER-GUIDE.md](docs/DEVELOPER-GUIDE.md) |
 | retrieval, the archive, the index | [docs/RETRIEVAL.md](docs/RETRIEVAL.md), [docs/PIPELINE.md](docs/PIPELINE.md) |
